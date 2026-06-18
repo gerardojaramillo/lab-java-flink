@@ -1,0 +1,36 @@
+package org.example;
+
+import java.io.File;
+
+import org.apache.flink.api.common.eventtime.WatermarkStrategy;
+import org.apache.flink.connector.file.src.FileSource;
+import org.apache.flink.connector.file.src.reader.TextLineInputFormat;
+import org.apache.flink.core.fs.Path;
+import org.apache.flink.streaming.api.environment.StreamExecutionEnvironment;
+import org.apache.flink.table.api.bridge.java.StreamTableEnvironment;
+
+class UsingOfFlinkStreamTable {
+
+    public void processPeople() throws Exception {
+        var fileSource = FileSource.forRecordStreamFormat(new TextLineInputFormat(),
+                Path.fromLocalFile(new File("")))
+                .build();
+
+        var env = StreamExecutionEnvironment.getExecutionEnvironment();
+        var tableEnv = StreamTableEnvironment.create(env);
+        var dataStream = env.fromSource(fileSource,
+                WatermarkStrategy.noWatermarks(), "");
+        tableEnv.createTemporaryView("dataStream", dataStream);
+        var table = tableEnv.sqlQuery("select * from dataStream");
+
+        table.execute().print();
+
+        env.execute();
+    }
+
+    public static void main(String[] args) throws Exception {
+        var usingOfFlinkStreamTable = new UsingOfFlinkStreamTable();
+        usingOfFlinkStreamTable.processPeople();
+    }
+
+}
