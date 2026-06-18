@@ -1,0 +1,9 @@
+{
+    "files.watcherExclude": {
+        "**/target": true
+    },
+    "java.compile.nullAnalysis.mode": "automatic",
+    "editor.parameterHints.enabled": false,
+    "editor.inlayHints.enabled": "off",
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
