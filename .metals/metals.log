@@ -5767,3 +5767,131 @@ WARNING: Unmatched cancel notification for request id 4301
 2026.06.18 23:42:25 INFO  Memory monitor stopped[0m
 2026.06.18 23:42:25 INFO  shutting down Metals[0m
 2026.06.18 23:42:26 INFO  Exiting server[0m
+2026.06.19 13:50:38 INFO  Started: Metals version 1.6.7 in folders '/Users/m4station/Workspace/lab-java-flink' for client Visual Studio Code 1.125.0.[0m
+2026.06.19 13:50:38 INFO  Memory monitor started[0m
+Jun 19, 2026 1:50:39 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.19 13:50:40 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.06.19 13:51:59 INFO  Shutting down server[0m
+2026.06.19 13:51:59 INFO  Memory monitor stopped[0m
+2026.06.19 13:51:59 INFO  shutting down Metals[0m
+2026.06.19 13:51:59 INFO  Exiting server[0m
+2026.06.19 13:51:59 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.lang.Thread.run(Thread.java:1583)
+[0m
+2026.06.19 13:53:11 INFO  Started: Metals version 1.6.7 in folders '/Users/m4station/Workspace/lab-java-flink' for client Visual Studio Code 1.125.0.[0m
+2026.06.19 13:53:11 INFO  Memory monitor started[0m
+2026.06.19 13:53:11 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.06.19 13:53:11 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:12 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:26 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:27 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:28 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:28 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:30 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:30 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:33 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:33 INFO  Created report: Optional[file:///Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java][0m
+2026.06.19 13:53:33 INFO  empty definition using pc, found symbol in pc: org/apache/flink/streaming/api/environment/StreamExecutionEnvironment# (full report at: "/Users/m4station/Workspace/lab-java-flink/.metals/.reports/metals-full/2026-06-19/r_empty-definition_13-53-33-691.md")[0m
+2026.06.19 13:53:40 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:40 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:41 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/KafkaMessageDeserialization.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:47 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:47 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:53 WARN  no build target for: /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java[0m
+2026.06.19 13:53:53 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:57 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:53:59 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 13:54:01 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:30 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:30 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:32 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:36 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:37 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:38 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:40 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:39 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:43 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:43 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:43 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:43 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:47 WARN  no build target for: /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java[0m
+2026.06.19 14:00:47 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:00:48 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:43 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:44 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:44 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:44 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:45 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:44 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:45 WARN  no build target for: /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java[0m
+2026.06.19 14:01:45 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:46 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:01:47 WARN  no build target for: /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java[0m
+2026.06.19 14:01:47 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:24:16 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:25:56 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:25:56 WARN  no build target for: /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java[0m
+2026.06.19 14:25:56 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:25:56 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:25:56 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+2026.06.19 14:27:11 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m
+Jun 19, 2026 2:30:27 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.06.19 14:30:28 INFO  no build target found for /Users/m4station/Workspace/lab-java-flink/app/src/main/java/org/example/UsingOfFlinkKafkaSource.java. Using fallback presentation compiler.[0m

@@ -8,7 +8,6 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 
 import org.apache.flink.api.common.eventtime.WatermarkStrategy;
-import org.apache.flink.api.common.serialization.SimpleStringSchema;
 import org.apache.flink.api.common.typeinfo.TypeInformation;
 import org.apache.flink.connector.kafka.source.KafkaSource;
 import org.apache.flink.connector.kafka.source.enumerator.initializer.OffsetsInitializer;
@@ -37,11 +36,6 @@ class UsingOfFlinkKafkaSource {
         env.execute();
     }
 
-    public static void main(String[] args) throws Exception {
-        var usingOfFlinkKafkaSource = new UsingOfFlinkKafkaSource();
-        usingOfFlinkKafkaSource.streamingStart();
-    }
-
     static class KafkaMessageDeserialization implements KafkaRecordDeserializationSchema<Message> {
 
         @Override
@@ -61,6 +55,11 @@ class UsingOfFlinkKafkaSource {
             return TypeInformation.of(Message.class);
         }
 
+    }
+
+    public static void main(String[] args) throws Exception {
+        var usingOfFlinkKafkaSource = new UsingOfFlinkKafkaSource();
+        usingOfFlinkKafkaSource.streamingStart();
     }
 
 }
