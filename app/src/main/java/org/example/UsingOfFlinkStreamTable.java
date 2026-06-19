@@ -1,3 +1,8 @@
+/**
+ * UsingOfFlinkStreamTable.java
+ * 
+ */
+
 package org.example;
 
 import java.io.File;
@@ -9,28 +14,46 @@ import org.apache.flink.core.fs.Path;
 import org.apache.flink.streaming.api.environment.StreamExecutionEnvironment;
 import org.apache.flink.table.api.bridge.java.StreamTableEnvironment;
 
+import org.apache.flink.types.Row;
+import org.apache.flink.types.RowKind;
+import org.apache.flink.api.common.typeinfo.Types;
+
 class UsingOfFlinkStreamTable {
 
-    public void processPeople() throws Exception {
+    void continuousReading() throws Exception {
+        var filename = "/Users/millodev/Files/people.csv";
         var fileSource = FileSource.forRecordStreamFormat(new TextLineInputFormat(),
-                Path.fromLocalFile(new File("")))
-                .build();
-
+                Path.fromLocalFile(new File(filename))).build();
         var env = StreamExecutionEnvironment.getExecutionEnvironment();
         var tableEnv = StreamTableEnvironment.create(env);
-        var dataStream = env.fromSource(fileSource,
-                WatermarkStrategy.noWatermarks(), "");
+        env.setParallelism(4);
+        var dataStream = env.fromSource(fileSource, WatermarkStrategy.noWatermarks(),
+                "UsingOfFlinkStreamTable")
+                .map(line -> {
+                    var splitLine = line.split(",");
+                    return Row.of(splitLine[0], splitLine[1], splitLine[2], splitLine[3]);
+                })
+                .returns(Types.ROW_NAMED(new String[] { "name", "country", "age", "gender" }, Types.STRING,
+                        Types.STRING, Types.STRING,
+                        Types.STRING));
         tableEnv.createTemporaryView("dataStream", dataStream);
-        var table = tableEnv.sqlQuery("select * from dataStream");
-
-        table.execute().print();
-
+        var aggrTable = tableEnv.sqlQuery(
+                """
+                          select gender, COUNT(gender) AS COUNTER
+                            from dataStream
+                        group by gender
+                                      """);
+        var result = tableEnv.toChangelogStream(aggrTable);
+        result.filter(row -> {
+            var kind = row.getKind();
+            return kind == RowKind.INSERT || kind == RowKind.UPDATE_AFTER;
+        }).print();
         env.execute();
     }
 
     public static void main(String[] args) throws Exception {
         var usingOfFlinkStreamTable = new UsingOfFlinkStreamTable();
-        usingOfFlinkStreamTable.processPeople();
+        usingOfFlinkStreamTable.continuousReading();
     }
 
 }
