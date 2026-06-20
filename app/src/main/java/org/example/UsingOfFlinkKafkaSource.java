@@ -21,11 +21,11 @@ class UsingOfFlinkKafkaSource {
     void streamingStart() throws Exception {
         var kafkaSource = KafkaSource.<Message>builder()
                 .setBootstrapServers("localhost:9094,localhost:9095,localhost:9096")
-                .setGroupId("dummy-group")
-                .setTopics("dummy")
+                .setGroupId("atm-transaction-store-group")
+                .setTopics("atm-transaction-store")
                 .setDeserializer(new KafkaMessageDeserialization())
                 // .setValueOnlyDeserializer(new SimpleStringSchema())
-                .setStartingOffsets(OffsetsInitializer.latest())
+                .setStartingOffsets(OffsetsInitializer.earliest())
                 .build();
         var env = StreamExecutionEnvironment.getExecutionEnvironment();
         env.setParallelism(4);
